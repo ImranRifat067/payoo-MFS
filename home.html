@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- tailwind -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- deisyui -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awosome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-[#f4f5f7] h-full">
+    <div class="bg-white max-w-lg mx-auto rounded-b-xl">
+      <div
+        class="min-h-[50px] flex justify-between items-center p-4 border-b-1 border-cyan-200"
+      >
+        <div class="flex">
+          <img src="./assets/Group.png" alt="" />
+          <div class="ml-3">
+            <h2 class="font-semibold">$<span id="available-balance">45000</span></h2>
+            <p>Available Balance</p>
+          </div>
+        </div>
+        <div>
+          <button class="btn text-[#08080880]">
+            <i class="fa-solid fa-arrow-right-from-bracket rotate-180"></i
+            >logout
+          </button>
+        </div>
+      </div>
+      <div class="mt-8 p-4">
+        <h1 class="text-2xl font-bold">Wellcome to Payoo</h1>
+        <div></div>
+        <p class="mt-2">
+          🔥
+          <span class="text-[#08080880]"
+            >Enjoy easy and convenient financila services with us. Cashout
+            charge is low and</span
+          >
+        </p>
+      </div>
+      <div class="min-h-[200px] grid grid-cols-3 gap-4 p-4">
+        <div
+          class="border-2 border-gray-300 flex gap-2 flex-col items-center justify-center rounded-xl"
+        >
+          <img src="./assets/wallet1.png" alt="" />
+          <h1 class="font-medium">Add Money</h1>
+        </div>
+        <div
+          class="border-2 border-gray-300 flex gap-2 flex-col items-center justify-center rounded-xl"
+        >
+          <img src="./assets/send1.png" alt="" />
+          <h1 class="font-medium">Cashout
+        </div>
+        <div
+          class="border-2 border-gray-300 flex gap-2 flex-col items-center justify-center rounded-xl"
+        >
+          <img src="./assets/money1.png" alt="" />
+          <h1 class="font-medium">Transfer Money</h1>
+        </div>
+        <div
+          class="border-2 border-gray-300 flex gap-2 flex-col items-center justify-center rounded-xl"
+        >
+          <img src="./assets/bonus1.png" alt="" />
+          <h1 class="font-medium">Get Bonus</h1>
+        </div>
+        <div
+          class="border-2 border-gray-300 flex gap-2 flex-col items-center justify-center rounded-xl"
+        >
+          <img src="./assets/purse1.png" alt="" />
+          <h1 class="font-medium">Pay Bill</h1>
+        </div>
+        <div
+          class="border-2 border-gray-300 flex gap-2 flex-col items-center justify-center rounded-xl"
+        >
+          <img src="./assets/transaction1.png" alt="" />
+          <h1 class="font-medium">Transactions</h1>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-lg mx-auto w-[550px]  p-4 all-form-section">
+        <h1 class="mb-4 font-semibold text-lg">Add Money</h1>
+        <form action="" class="bg-white space-y-6 p-4 rounded-xl">
+
+          <div>
+            <label  class="font-semibold mb-2 block">Select A Bank</label>
+            <select id="select-bank"class="select bg-[#f4f5f7] rounded-3xl w-full">
+              <option disabled selected>Select bank</option>
+              <option>Islami Bank ltd</option>
+              <option>Grameed bank</option>
+              <option>Duch bangla bank</option>
+            </select>
+          </div>
+          <div>
+            <label class="font-semibold mb-2 block" for="">Bank Account Number</label>
+            
+            <input
+              id="bank-account"
+              type="text"
+              placeholder="Enter 11 digit account number"
+              class="input bg-[#f4f5f7] rounded-3xl w-full"
+            />
+          </div>
+          <div>
+            <label class="font-semibold mb-2 block" for="">Amount to Add</label>
+           
+            <input
+              id="add-amount"
+              type="text"
+              placeholder="Add amount to withdraw"
+              class="input bg-[#f4f5f7] rounded-3xl w-full"
+            />
+          </div>
+          <div>
+            <label class="font-semibold mb-2 block" for="">Pin Number</label>
+            
+            <input
+              id="pin-num"
+              type="text"
+              placeholder="Enter 4 digit pin number"
+              class="input bg-[#f4f5f7] rounded-3xl w-full"
+            />
+          </div>
+          <button
+          id="add-money-btn"
+          class="btn btn-primary w-full rounded-3xl text-white "
+        >
+          Add Money
+        </button>
+        </form>
+
+    </div>
+    <script src="./script/home.js"></script>
+  </body>
+</html>
